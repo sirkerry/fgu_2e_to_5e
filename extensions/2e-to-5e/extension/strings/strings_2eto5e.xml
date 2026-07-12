@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<root>
+	<string name="convert2eto5e_tooltip_npc">Drop a 2E NPC here to convert its stats onto this 5E NPC (quick-conversion formula)</string>
+	<string name="convert2eto5e_tooltip_encounter">Drop a 2E Encounter here to convert every linked NPC to a new 5E NPC record</string>
+</root>

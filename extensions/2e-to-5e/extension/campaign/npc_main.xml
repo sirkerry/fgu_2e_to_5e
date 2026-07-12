@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<root>
+	<windowclass name="npc" merge="join">
+		<sheetdata>
+			<genericcontrol name="convert2eto5e_npc_drop">
+				<bounds>-82,2,47,50</bounds>
+				<icon>button_link_npc</icon>
+				<tooltip textres="convert2eto5e_tooltip_npc" />
+				<script>
+					function onDrop(x, y, draginfo)
+						return TwoEToFiveENpc.onDrop(draginfo, window.getDatabaseNode());
+					end
+				</script>
+			</genericcontrol>
+		</sheetdata>
+	</windowclass>
+</root>
